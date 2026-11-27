@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>You're on the bridge — Onebridge</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#0b1b2b;--navy:#0e2238;--bridge:#1f9d6b;--bridge-2:#27c088;--mint:#e7f7ef;--gold:#f2b84b;--paper:#f7f8f5;--line:#e3e7e4;--muted:#5d6b78}
+  *{box-sizing:border-box;margin:0;padding:0}
+  [hidden]{display:none!important}
+  body{font-family:Inter,system-ui,sans-serif;background:linear-gradient(160deg,var(--ink),var(--navy));color:#fff;min-height:100vh;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  .serif{font-family:Fraunces,Georgia,serif}
+  .wrap{max-width:720px;margin:0 auto;padding:48px 16px 80px}
+  .logo{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:1.1rem;color:#fff;text-decoration:none}
+  .hero{text-align:center;margin:40px 0 32px}
+  .tick{width:76px;height:76px;border-radius:50%;background:var(--bridge);display:grid;place-items:center;margin:0 auto 22px;box-shadow:0 0 0 12px rgba(39,192,136,.15);animation:pop .5s cubic-bezier(.2,1.6,.4,1)}
+  @keyframes pop{from{transform:scale(.3);opacity:0}}
+  h1{font-size:clamp(2rem,5vw,2.9rem);line-height:1.12;letter-spacing:-.02em}
+  .hero p{color:#c3d0db;font-size:1.08rem;margin-top:12px}
+  .pos{display:inline-block;margin-top:22px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:14px 26px}
+  .pos small{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:#9fb1c1}
+  .pos b{font-size:2.4rem;color:var(--gold)}
+  .card{background:#fff;color:var(--ink);border-radius:22px;padding:28px;margin-top:22px;box-shadow:0 40px 80px -30px rgba(0,0,0,.55)}
+  .card h2{font-size:1.3rem;letter-spacing:-.01em}
+  .card p.lead{color:var(--muted);margin:6px 0 18px}
+  .linkrow{display:flex;gap:8px}
+  .linkrow input{flex:1;min-width:0;font:500 .95rem Inter,sans-serif;padding:13px 14px;border:1.5px solid var(--line);border-radius:11px;background:var(--paper);color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font:600 .95rem Inter,sans-serif;padding:13px 18px;border-radius:11px;background:var(--bridge);color:#fff;text-decoration:none;white-space:nowrap}
+  .btn:hover{background:var(--bridge-2)}
+  .share{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+  @media(max-width:520px){.share{grid-template-columns:1fr 1fr}}
+  .share a,.share button{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px;border-radius:11px;border:1.5px solid var(--line);background:#fff;font:600 .9rem Inter,sans-serif;color:var(--ink);text-decoration:none;cursor:pointer}
+  .share a:hover,.share button:hover{border-color:var(--bridge)}
+  .share .wa{background:#25d366;border-color:#25d366;color:#fff;grid-column:1/-1;font-size:1rem;padding:14px}
+  .miles{list-style:none;margin-top:8px}
+  .miles li{display:flex;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+  .miles li:last-child{border:0}
+  .dot{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none;background:var(--paper);color:var(--muted);border:2px solid var(--line)}
+  .miles li.done .dot{background:var(--bridge);color:#fff;border-color:var(--bridge)}
+  .miles strong{display:block;font-size:.98rem}
+  .miles span{font-size:.86rem;color:var(--muted)}
+  .bar{height:10px;border-radius:99px;background:var(--paper);overflow:hidden;margin:6px 0 4px}
+  .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--bridge),var(--bridge-2));border-radius:99px;transition:width 1s}
+  .next{list-style:none;display:grid;gap:12px;margin-top:6px}
+  .next li{display:flex;gap:12px;color:#3d4b57}
+  .copied{font-size:.82rem;color:var(--bridge);height:1em;margin-top:6px}
+  .foot{text-align:center;color:#7f93a6;font-size:.78rem;margin-top:30px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="logo" href="index.html">
+    <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1f9d6b"/><path d="M5 22c4-9 18-9 22 0" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M5 22h22M11 22v-4.5M16 22v-6M21 22v-4.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+    Onebridge
+  </a>
+
+  <div class="hero">
+    <div class="tick"><svg width="36" height="36" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div>
+    <h1 class="serif">You're on the bridge.</h1>
+    <p>Your spot is reserved. Check your inbox to confirm your email. One last step: <strong>don't cross alone.</strong></p>
+    <div class="pos" id="posBox" hidden><small>Your place in line</small><b id="posNum">#—</b></div>
+  </div>
+
+  <div class="card">
+    <h2>Move up the list: share your link</h2>
+    <p class="lead">Every friend who joins with your link moves you up and unlocks founding-member rewards.</p>
+    <div class="linkrow">
+      <input id="refLink" readonly aria-label="Your referral link">
+      <button class="btn" id="copyBtn">Copy</button>
+    </div>
+    <div class="copied" id="copied" aria-live="polite"></div>
+    <div class="share">
+      <a class="wa" id="shWa" target="_blank" rel="noopener">Share on WhatsApp</a>
+      <a id="shX" target="_blank" rel="noopener">X / Twitter</a>
+      <a id="shLi" target="_blank" rel="noopener">LinkedIn</a>
+      <a id="shFb" target="_blank" rel="noopener">Facebook</a>
+      <a id="shTg" target="_blank" rel="noopener">Telegram</a>
+      <a id="shSms">Text message</a>
+      <a id="shMail">Email</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Your founding rewards</h2>
+    <p class="lead"><span id="refCount">0</span> friends joined with your link so far.</p>
+    <div class="bar"><i id="bar"></i></div>
+    <ul class="miles" id="miles"></ul>
+    <p style="font-size:.76rem;color:var(--muted);margin-top:10px">Referrals count once your friend confirms their email. Rewards are subject to final terms and account verification at launch.</p>
+  </div>
+
+  <div class="card">
+    <h2>What happens next</h2>
+    <ul class="next">
+      <li>📩 <span><strong>Confirm your email.</strong> It keeps your spot and makes sure your invite reaches you.</span></li>
+      <li>📲 <span><strong>Watch for updates.</strong> We'll share sneak peeks and launch news as we build.</span></li>
+      <li>🚀 <span><strong>Get your invite.</strong> Accounts open in waves from early 2027, top of the list first.</span></li>
+    </ul>
+  </div>
+
+  <p class="foot">Onebridge is not yet live. Features and availability are subject to change and regulatory approval.</p>
+</div>
+
+<script>
+const CONFIG = {
+  LANDING_URL: 'https://www.useonebridge.com/', // [CONFIRM] canonical landing URL that carries ?ref=
+  REFERRAL_STATS_ENDPOINT: '' // optional GET ?code=XYZ -> {"referrals":2,"position":812}
+};
+const MILESTONES=[
+  [1,'Founding Member','Badge + a place in the first invite waves'],
+  [3,'Fee-free transfers','Your first international transfers on us'],
+  [5,'Founders card','Priority access to the limited Founders card'],
+  [10,"Founders' Circle",'Shape the product + a lifetime founding perk']
+];
+const qs=new URLSearchParams(location.search);
+let code=qs.get('code'); try{code=code||localStorage.getItem('ob_my_code')}catch(e){}
+const persona=qs.get('p')||'';
+const link=new URL(CONFIG.LANDING_URL); if(code) link.searchParams.set('ref',code);
+link.searchParams.set('utm_source','referral'); link.searchParams.set('utm_medium','share');
+const url=link.toString();
+document.getElementById('refLink').value=url;
+
+const MSG={
+  diaspora:"I just joined the Onebridge waitlist: one account for sending and managing money across countries. Join with my link and we both move up 👇",
+  remote:"Getting paid internationally? I just joined Onebridge: one multi-currency account for global earners. Join with my link and we both move up 👇",
+  student:"Tuition and living costs abroad, all in one account. I just joined the Onebridge waitlist. Join with my link and we both move up 👇",
+  expat:"Living between countries? I just joined Onebridge: one account for every life you live. Join with my link and we both move up 👇"
+};
+const text=MSG[persona]||"I just joined the Onebridge waitlist: one account for every life you live, in every currency. Join with my link and we both move up 👇";
+const e=encodeURIComponent;
+document.getElementById('shWa').href=`https://wa.me/?text=${e(text+' '+url)}`;
+document.getElementById('shX').href=`https://twitter.com/intent/tweet?text=${e(text)}&url=${e(url)}`;
+document.getElementById('shLi').href=`https://www.linkedin.com/sharing/share-offsite/?url=${e(url)}`;
+document.getElementById('shFb').href=`https://www.facebook.com/sharer/sharer.php?u=${e(url)}`;
+document.getElementById('shTg').href=`https://t.me/share/url?url=${e(url)}&text=${e(text)}`;
+document.getElementById('shSms').href=`sms:?&body=${e(text+' '+url)}`;
+document.getElementById('shMail').href=`mailto:?subject=${e("I saved you a spot on Onebridge")}&body=${e(text+'\n\n'+url)}`;
+
+function track(evt,props={}){try{(window.dataLayer=window.dataLayer||[]).push({event:evt,...props});if(window.gtag)gtag('event',evt,props);if(window.posthog)posthog.capture(evt,props)}catch(x){}}
+document.querySelectorAll('.share a').forEach(a=>a.addEventListener('click',()=>track('referral_share',{channel:a.id.replace('sh','').toLowerCase()})));
+
+const copyBtn=document.getElementById('copyBtn');
+copyBtn.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(url)}catch(x){const i=document.getElementById('refLink');i.select();document.execCommand('copy')}
+  document.getElementById('copied').textContent='Link copied. Paste it into your group chats!';
+  copyBtn.textContent='Copied ✓'; setTimeout(()=>copyBtn.textContent='Copy',2000);
+  track('referral_share',{channel:'copy'});
+});
+if(navigator.share){
+  const b=document.createElement('button'); b.textContent='More…'; b.type='button';
+  b.onclick=()=>{navigator.share({title:'Onebridge',text,url}).catch(()=>{});track('referral_share',{channel:'native'})};
+  document.querySelector('.share').appendChild(b);
+}
+
+function render(count,pos){
+  document.getElementById('refCount').textContent=count;
+  document.getElementById('bar').style.width=Math.min(100,count/10*100)+'%';
+  document.getElementById('miles').innerHTML=MILESTONES.map(([n,t,d])=>`<li class="${count>=n?'done':''}"><div class="dot">${count>=n?'✓':n}</div><div><strong>${t}</strong><span>${n} friend${n>1?'s':''} · ${d}</span></div></li>`).join('');
+  if(pos){document.getElementById('posBox').hidden=false;document.getElementById('posNum').textContent='#'+Number(pos).toLocaleString()}
+}
+render(0, qs.get('pos'));
+if(CONFIG.REFERRAL_STATS_ENDPOINT && code){
+  fetch(CONFIG.REFERRAL_STATS_ENDPOINT+'?code='+e(code)).then(r=>r.json()).then(d=>render(d.referrals||0,d.position||qs.get('pos'))).catch(()=>{});
+}
+track('page_view_thankyou',{persona});
+</script>
+</body>
+</html>
